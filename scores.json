@@ -1,0 +1,15 @@
+{
+  "class": "CS 7th sem - Unit Test 2",
+  "max_score": 100,
+  "students": [
+    { "name": "Aditi",   "score": 78 },
+    { "name": "Rohan",   "score": 92 },
+    { "name": "Meera",   "score": 64 },
+    { "name": "Karthik", "score": 88 },
+    { "name": "Sneha",   "score": 71 },
+    { "name": "Varun",   "score": 45 },
+    { "name": "Divya",   "score": 95 },
+    { "name": "Nikhil",  "score": null },
+    { "name": "Ananya",  "score": 83 }
+  ]
+}
